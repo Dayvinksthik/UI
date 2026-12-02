@@ -337,4 +337,28 @@ The bundled icon collection is included in the `fip` file.
 
 A complete implementation demonstrating the library's components and configuration is available here:
 
-[View Example.lua](https://github.com/Dayvinksthik/UI/blob/main/Example
+[View Example.lua](https://github.com/Dayvinksthik/UI/blob/main/Example.lua)
+
+## Repository Structure
+
+```text
+UI/
+├── Example.lua
+├── fip
+└── README.md
+```
+
+## Credits
+
+- **Developer:** [Dayvinksthik](https://github.com/Dayvinksthik)
+- **Icon Collection:** Bundled Steel Icons generated using Tree Hub CLI.
+
+## License
+
+No license has been specified in this repository. All rights and permissions should be clarified by the repository owner before redistribution or reuse.
+
+---
+
+**Made by Dayvinksthik.**
+
+If you use this library in your project, consider giving the repository a ⭐ on GitHub.
